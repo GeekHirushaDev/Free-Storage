@@ -1,0 +1,11 @@
+/vendor/
+/.env
+/session/*
+!/session/.htaccess
+!/session/.gitkeep
+*.session
+*.session.lock
+*.ipc
+composer.lock
+.DS_Store
+Thumbs.db
